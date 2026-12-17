@@ -1,0 +1,11 @@
+{
+  "name": "simulator-risiko-gambut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simulator 'Bagaimana Jika' risiko kebakaran lahan gambut (UAS Sistem Informasi Kehutanan)",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node tests/run.mjs"
+  }
+}
